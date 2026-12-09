@@ -2,7 +2,7 @@
 
 [🌐 多语言下载页 / Multilingual downloads / ダウンロード / 다운로드](https://zuoqin123222.github.io/GetAmped-Mobile/)
 
-[Download latest Android APK · v0.41](https://github.com/zuoqin123222/GetAmped-Mobile/releases/download/v0.41/GetAmped-Mobile-Android-v0.41.apk) · Android 8.0+
+Android v0.42: full APK preparing. Supported installed clients can update in the app. / 完整包准备中，匹配的旧版可在 App 内更新。
 
 **Android: available · iOS: not yet available**
 
@@ -62,11 +62,12 @@ Only the current Android version is listed for download. Some mouse-dependent eq
 
 마우스 입력이 필요한 일부 장비는 터치 호환성 검증이 필요하며 모든 기술의 Android 검증 완료를 의미하지 않습니다.
 
-## v0.41
+## v0.42
 
-修订装备说明：移除由动画和脚本函数机械推导的“持续攻击物、召唤物或投射物、多段命中、带有位移”等误导文案。保留原官方具体招式；缺少可靠资料的装备明确标记待核对并保留原装备介绍，不再把表演或判定流程当成招式内容。黑色法杖仅保留已核对的具体招式，其他派生保留缺口标记。
-建立统一移动版本身份：装备说明、默认操作配置与实际原规则/资源进入双端构建核对。发布工具支持最近旧包增量可用后自动启动 Mac 固定构建流程；iOS 实际更新以 Mac 完成适配、构建、验证和签名分发为准。原战斗规则、香水独立残量及现有正式操作设置保留。
+装备招式说明累计核对 3,713 项，补齐大量原资料缺失的按键、连段、耗蓝和触发条件。另有 8 件缺少对应原版资源，仍显示「待核对」。活动专用装备补充原玩法说明，训练模式继续遵循原版装备限制。
 
-APK: 918,938,894 bytes
+离线训练改进了部分招式的触屏选点、镜头复位、战斗提示和卸装清理；元素宝石可在原能量条充满后点击元素图标。部分互动和活动仍以原版 PC 记录为准。
 
-SHA-256: `409847277cbc8cf6befe7734971e8326606459c58526afa5b56db10f5145466a`
+APK: 919,581,966 bytes
+
+SHA-256: `6c1da94b2a0a3efe3e31181086f13bd77e06ce43f93e86c33d4d675d4897cd13`
