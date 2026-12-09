@@ -2,7 +2,7 @@
 
 [🌐 多语言下载页 / Multilingual downloads / ダウンロード / 다운로드](https://zuoqin123222.github.io/GetAmped-Mobile/)
 
-[Download latest Android APK · v0.42](https://github.com/zuoqin123222/GetAmped-Mobile/releases/download/v0.42/GetAmped-Mobile-Android-v0.42.apk) · Android 8.0+
+Android v0.43: full APK preparing. Supported installed clients can update in the app. / 完整包准备中，匹配的旧版可在 App 内更新。
 
 **Android: available · iOS: not yet available**
 
@@ -62,12 +62,10 @@ Only the current Android version is listed for download. Some mouse-dependent eq
 
 마우스 입력이 필요한 일부 장비는 터치 호환성 검증이 필요하며 모든 기술의 Android 검증 완료를 의미하지 않습니다.
 
-## v0.42
+## v0.43
 
-装备招式说明累计核对 3,713 项，补齐大量原资料缺失的按键、连段、耗蓝和触发条件。另有 8 件缺少对应原版资源，仍显示「待核对」。活动专用装备补充原玩法说明，训练模式继续遵循原版装备限制。
+修复下载完成后退出安装提示、再次更新却要重新下载的问题。点弹窗外侧不会关闭；选「稍后」、返回或取消系统安装后，可从「安装已下载更新」继续，断网也能安装。覆盖安装保留游戏设置。
 
-离线训练改进了部分招式的触屏选点、镜头复位、战斗提示和卸装清理；元素宝石可在原能量条充满后点击元素图标。部分互动和活动仍以原版 PC 记录为准。
+APK: 919,586,062 bytes
 
-APK: 919,581,966 bytes
-
-SHA-256: `6c1da94b2a0a3efe3e31181086f13bd77e06ce43f93e86c33d4d675d4897cd13`
+SHA-256: `0f9f7c31b743ed3626f8acf93bf59d33a5dce33ec04ac284e7d995f92f738b28`
