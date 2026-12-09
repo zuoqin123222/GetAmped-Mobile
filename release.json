@@ -3,7 +3,6 @@
   "versionCode": 47,
   "bytes": 919586062,
   "sha256": "0f9f7c31b743ed3626f8acf93bf59d33a5dce33ec04ac284e7d995f92f738b28",
-  "url": "",
-  "changes": "修复下载完成后退出安装提示、再次更新却要重新下载的问题。点弹窗外侧不会关闭；选「稍后」、返回或取消系统安装后，可从「安装已下载更新」继续，断网也能安装。覆盖安装保留游戏设置。",
-  "status": "preparing"
+  "url": "https://github.com/zuoqin123222/GetAmped-Mobile/releases/download/v0.43/GetAmped-Mobile-Android-v0.43.apk",
+  "changes": "修复下载完成后退出安装提示、再次更新却要重新下载的问题。点弹窗外侧不会关闭；选「稍后」、返回或取消系统安装后，可从「安装已下载更新」继续，断网也能安装。覆盖安装保留游戏设置。"
 }
